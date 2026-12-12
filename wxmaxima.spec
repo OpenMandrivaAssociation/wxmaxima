@@ -29,6 +29,7 @@ menus and dialogs.
 %files -f %{name}.lang
 %license COPYING
 %{_bindir}/%{name}
+%{_bindir}/wxmxdiff
 %{_datadir}/doc/%{name}/*
 %{_datadir}/bash-completion/completions/%{name}
 %{_datadir}/wxMaxima
@@ -40,7 +41,9 @@ menus and dialogs.
 %{_iconsdir}/hicolor/*/apps/*wxMaxima.svg
 %{_metainfodir}/*.appdata.xml
 %{_mandir}/man1/%{name}.1.*
+%{_mandir}/man1/wxmxdiff.1.*
 %{_mandir}/de/man1/%{name}.1.*
+%{_mandir}/de/man1/wxmxdiff.1.*
 
 #--------------------------------------------------------------------
 
