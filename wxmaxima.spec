@@ -1,4 +1,4 @@
-%global wxver 3.2
+%global wxver 3.4
 
 Name:		wxmaxima
 Version:	26.07.1
