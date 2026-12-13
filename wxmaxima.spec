@@ -18,7 +18,7 @@ BuildRequires:	pkgconfig(libxml-2.0)
 BuildRequires:	wxgtku%{wxver}-devel
 
 Requires:	maxima
-Requires:	jsmath-fonts
+# jsMath fonts are installed with wxMaxima. Cooker has no jsmath-fonts package.
 
 %description
 wxMaxima is a cross-platform graphical front-end for the computer
